@@ -1,0 +1,6 @@
+Problem: Small business owners and freelancers need simple fillable invoices, expense logs, receipt trackers, and basic accounting forms, but they currently juggle scraps of paper, notebooks, and messy spreadsheets. Example: a freelance photographer in Indiana invoices clients on napkins, logs mileage in a crumpled notebook, and stuffs receipts into a shoebox, then panics at tax time because nothing reconciles.
+Who: Small business owners, freelancers, independent contractors, and solo entrepreneurs who run low-volume bookkeeping without buying accounting software.
+Today: They write invoices by hand on paper, track expenses in spreadsheets or paper notebooks, keep receipts in shoeboxes, and reconstruct months of transactions at tax time. It hurts because records are incomplete, hours are wasted rebuilding history, and tax deductions get missed.
+Alternatives: QuickBooks Self-Employed (too expensive and complex for a side hustle, requires a monthly subscription and internet), Google Sheets templates (not print-friendly, require a Google account and internet, easy to accidentally break formulas).
+Why this wins: Fillable, print-ready Markdown and HTML forms that work offline in any browser, need no account or proprietary software, and are free to copy and adapt under the MIT license.
+VERDICT: BUILD

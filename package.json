@@ -1,0 +1,15 @@
+{
+  "name": "free-small-business-forms-kit",
+  "version": "1.0.0",
+  "description": "Fillable, printable invoices, expense logs, receipt trackers, and basic accounting forms for small business owners. Credit Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "forms/",
+    "docs/",
+    "LICENSE",
+    "README.md"
+  ]
+}

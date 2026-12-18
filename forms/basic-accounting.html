@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basic Accounting Form - Asdale Dynamics Freebies Kit</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; color: #1a1a1a; line-height: 1.5; padding: 20px; max-width: 800px; margin: 0 auto; }
+  @media print { body { padding: 0; } .no-print { display: none !important; } @page { margin: 18mm; } }
+  .form { border: 2px solid #111827; padding: 32px 40px; background: #ffffff; }
+  .header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+  .brand { font-size: 26px; font-weight: 800; letter-spacing: 2px; color: #111827; }
+  .brand small { font-weight: 400; font-size: 12px; letter-spacing: 0; color: #6b7280; display: block; margin-top: 4px; }
+  .doc-title { font-size: 20px; font-weight: 700; text-align: right; }
+  .doc-title .label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 1px; display: block; }
+  .section { margin-bottom: 22px; }
+  .section-title { font-size: 14px; font-weight: 700; letter-spacing: 0.5px; color: #111827; border-bottom: 1px solid #d1d5db; padding-bottom: 4px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+  table.acct-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+  table.acct-table th { text-align: left; border-bottom: 2px solid #111827; padding: 8px 8px; font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; }
+  table.acct-table td { border-bottom: 1px solid #d1d5db; padding: 10px 8px; font-size: 13px; }
+  table.acct-table td input { width: 100%; border: none; outline: none; font: inherit; font-size: 13px; background: transparent; padding: 4px 0; }
+  table.acct-table td.empty-row { height: 30px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .field { margin-bottom: 12px; }
+  .field label { font-size: 11px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 4px; }
+  .field input { width: 100%; border: 1px solid #d1d5db; padding: 6px 8px; font-size: 13px; border-radius: 4px; }
+  .field input:focus { border-color: #111827; outline: none; }
+  .total-row { font-weight: 700; font-size: 15px; border-top: 2px solid #111827; padding-top: 8px; }
+  .total-row td { padding-top: 8px; }
+  .footer { margin-top: 36px; font-size: 12px; color: #6b7280; border-top: 1px solid #d1d5db; padding-top: 16px; }
+  .controls { margin-bottom: 16px; text-align: center; }
+  button { background: #111827; color: #fff; border: none; padding: 8px 16px; font-size: 13px; cursor: pointer; border-radius: 4px; }
+  button:hover { background: #374151; }
+</style>
+</head>
+<body>
+
+<div class="controls no-print">
+  <button onclick="window.print()">Print Accounting Form</button>
+  <button onclick="location.reload()">Clear all fields</button>
+</div>
+
+<div class="form">
+  <div class="header">
+    <div class="brand">ASDALE DYNAMICS, LLC<br><small>Freebies Kit &bull; Basic Accounting Form</small></div>
+    <div class="doc-title"><span class="label">Simple Income &amp; Expense Statement</span>Period: ________</div>
+  </div>
+
+  <div class="two-col">
+    <div class="field">
+      <label>Business name</label>
+      <input type="text" placeholder="Your business name">
+    </div>
+    <div class="field">
+      <label>Statement period</label>
+      <input type="text" placeholder="MM/YYYY to MM/YYYY">
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Income</div>
+    <table class="acct-table">
+      <thead>
+        <tr><th style="width: 56%;">Source</th><th style="width: 44%;">Amount</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="empty-row"><input type="text" placeholder="Income source"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Income source"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Income source"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Income source"></td><td><input type="number" placeholder="0.00"></td></tr>
+      </tbody>
+    </table>
+    <table style="border-collapse: collapse;">
+      <tr class="total-row"><td style="text-align: right;">Total income</td><td><input type="number" placeholder="0.00"></td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Expenses</div>
+    <table class="acct-table">
+      <thead>
+        <tr><th style="width: 56%;">Expense category</th><th style="width: 44%;">Amount</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="empty-row"><input type="text" placeholder="Category"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Category"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Category"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Category"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Category"></td><td><input type="number" placeholder="0.00"></td></tr>
+        <tr><td class="empty-row"><input type="text" placeholder="Category"></td><td><input type="number" placeholder="0.00"></td></tr>
+      </tbody>
+    </table>
+    <table style="border-collapse: collapse;">
+      <tr class="total-row"><td style="text-align: right;">Total expenses</td><td><input type="number" placeholder="0.00"></td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Summary</div>
+    <table style="border-collapse: collapse; margin-bottom: 10px;">
+      <tr><td style="width: 60%; padding: 6px 8px; border-bottom: 1px solid #d1d5db;">Total income</td><td style="padding: 6px 8px; border-bottom: 1px solid #d1d5db;"><input type="number" placeholder="0.00"></td></tr>
+      <tr><td style="width: 60%; padding: 6px 8px; border-bottom: 1px solid #d1d5db;">Minus total expenses</td><td style="padding: 6px 8px; border-bottom: 1px solid #d1d5db;"><input type="number" placeholder="0.00"></td></tr>
+      <tr class="total-row"><td style="text-align: right;">Net profit (loss)</td><td><input type="number" placeholder="0.00"></td></tr>
+    </table>
+  </div>
+
+  <div class="footer">
+    <div><strong>Tip:</strong> Total income minus total expenses equals net profit or loss for the period. Keep this form with your receipts and invoices each month. <input type="text" placeholder="Notes"></div>
+    <div style="margin-top: 10px; font-size: 11px; color: #9ca3af;">Created with the Asdale Dynamics, LLC Freebies Kit &mdash; free printable small-business forms. Not a substitute for professional accounting or tax advice.</div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Log - Asdale Dynamics Freebies Kit</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; color: #1a1a1a; line-height: 1.5; padding: 20px; max-width: 800px; margin: 0 auto; }
+  @media print { body { padding: 0; } .no-print { display: none !important; } @page { margin: 18mm; } }
+  .log { border: 2px solid #111827; padding: 32px 40px; background: #ffffff; }
+  .header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+  .brand { font-size: 26px; font-weight: 800; letter-spacing: 2px; color: #111827; }
+  .brand small { font-weight: 400; font-size: 12px; letter-spacing: 0; color: #6b7280; display: block; margin-top: 4px; }
+  .doc-title { font-size: 20px; font-weight: 700; text-align: right; }
+  .doc-title .label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 1px; display: block; }
+  table.log-table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+  table.log-table th { text-align: left; border-bottom: 2px solid #111827; padding: 10px 8px; font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; }
+  table.log-table td { border-bottom: 1px solid #d1d5db; padding: 12px 8px; font-size: 13px; }
+  table.log-table td input { width: 100%; border: none; outline: none; font: inherit; font-size: 13px; background: transparent; padding: 4px 0; }
+  table.log-table td.empty-row { height: 32px; }
+  .totals { display: flex; justify-content: flex-end; margin-top: 12px; }
+  .totals table { border-collapse: collapse; }
+  .totals td { padding: 6px 10px; font-size: 14px; border-bottom: 1px solid #d1d5db; }
+  .totals td.label { text-align: right; color: #6b7280; width: 160px; }
+  .totals td.total-row { font-weight: 700; font-size: 16px; border-bottom: 2px solid #111827; }
+  .footer { margin-top: 36px; font-size: 12px; color: #6b7280; border-top: 1px solid #d1d5db; padding-top: 16px; }
+  .controls { margin-bottom: 16px; text-align: center; }
+  button { background: #111827; color: #fff; border: none; padding: 8px 16px; font-size: 13px; cursor: pointer; border-radius: 4px; }
+  button:hover { background: #374151; }
+  .field-row { display: flex; gap: 16px; margin-bottom: 14px; }
+  .field { flex: 1; }
+  .field label { font-size: 11px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 4px; }
+  .field input { width: 100%; border: 1px solid #d1d5db; padding: 6px 8px; font-size: 13px; border-radius: 4px; }
+  .field input:focus { border-color: #111827; outline: none; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+</style>
+</head>
+<body>
+
+<div class="controls no-print">
+  <button onclick="window.print()">Print Expense Log</button>
+  <button onclick="location.reload()">Clear all fields</button>
+</div>
+
+<div class="log">
+  <div class="header">
+    <div class="brand">ASDALE DYNAMICS, LLC<br><small>Freebies Kit &bull; Printable Expense Log</small></div>
+    <div class="doc-title"><span class="label">Expense Log</span>Period: ________</div>
+  </div>
+
+  <div class="three-col">
+    <div class="field">
+      <label>Business name</label>
+      <input type="text" placeholder="Your business name">
+    </div>
+    <div class="field">
+      <label>Log period (month)</label>
+      <input type="text" placeholder="MM/YYYY">
+    </div>
+    <div class="field">
+      <label>Prepared by</label>
+      <input type="text" placeholder="Your name">
+    </div>
+  </div>
+
+  <table class="log-table">
+    <thead>
+      <tr>
+        <th style="width: 14%;">Date</th>
+        <th style="width: 26%;">Vendor / payee</th>
+        <th style="width: 20%;">Category</th>
+        <th style="width: 24%;">Description</th>
+        <th style="width: 16%;">Amount</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+      <tr><td class="empty-row"><input type="text" placeholder="MM/DD"></td><td><input type="text" placeholder="Vendor"></td><td><input type="text" placeholder="Category"></td><td><input type="text" placeholder="Description"></td><td><input type="number" placeholder="0.00"></td></tr>
+    </tbody>
+  </table>
+
+  <div class="totals">
+    <table>
+      <tr class="total-row"><td class="label">Total expenses this period</td><td><input type="number" placeholder="0.00"></td></tr>
+    </table>
+  </div>
+
+  <div class="footer">
+    <div><strong>Tip:</strong> Keep receipts in a folder labeled by month, and match each receipt to a line above. <input type="text" placeholder="Notes"></div>
+    <div style="margin-top: 10px; font-size: 11px; color: #9ca3af;">Created with the Asdale Dynamics, LLC Freebies Kit &mdash; free printable small-business forms. Not a substitute for professional accounting or tax advice.</div>
+  </div>
+</div>
+
+</body>
+</html>
